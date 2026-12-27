@@ -1,2 +1,67 @@
-# overwatchlist-releases
-APKs der App OverWatchList
+# OverWatchList
+
+**Welchen Streamingdienst buchen wir diesen Monat?** Diese Android-App beantwortet die Frage anhand eurer eigenen Watchlist.
+
+➡️ **[Neueste Version herunterladen](https://github.com/int3ks/overwatchlist-releases/releases/latest)**
+
+## Wofür ist das gut?
+
+Bei Prime Video kann man Zusatzkanäle wie Apple TV, HBO Max oder Paramount+ dazubuchen. Dazu kommen eigene Dienste wie Netflix oder Disney+. Alles gleichzeitig wird teuer. Günstiger ist es, immer nur einen Dienst zu buchen, alles Interessante anzusehen und dann zu wechseln.
+
+Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell unübersichtlich und lässt sich nicht nach Zusatzkanal filtern. OverWatchList sortiert sie nach Kanal und zeigt ganz oben, wo am meisten auf euch wartet.
+
+## Was die App kann
+
+### Rangliste der Dienste
+- Zeigt für jeden Dienst, wie viele Titel ihr dort noch sehen wollt. Der lohnendste steht oben.
+- Sortiert wahlweise nach Anzahl der Titel oder nach geschätzten Stunden.
+- Dienste, die ihr sowieso habt, stehen getrennt und zählen nicht mit. Voreingestellt ist Prime Video, bei jedem anderen Dienst lässt es sich einschalten.
+- Ein Tipp auf einen Dienst zeigt alle seine Titel. Was als „gesehen“ abgehakt ist, zählt nicht mehr mit.
+
+### Prime-Watchlist einlesen
+- Anmeldung direkt auf der Amazon-Seite in der App, danach liest sie die ganze Watchlist ein.
+- Erkennt bei jedem Titel, zu welchem Zusatzkanal er gehört.
+- Fasst mehrere Staffeln einer Serie zusammen und überspringt, was schon in der App steht.
+- Lässt Titel weg, die es nur zu kaufen oder gerade gar nicht gibt.
+- Vor dem Übernehmen wählt ihr aus, was auf die Liste soll: einzelne Titel, ganze Kanäle, nur Serien oder nur Filme.
+
+### Infoseite fotografieren
+- Ihr fotografiert die Infoseite einer Serie vom Fernseher oder nehmt einen Screenshot aus der Galerie.
+- Die Texterkennung füllt Name, Genre, Anbieter, Zusatzkanal, Staffeln und Folgen aus, soweit sie auf dem Bild stehen.
+- Alles lässt sich ändern oder komplett von Hand eintragen.
+
+### Auto-Update
+- Beim Start sucht die App nach einer neuen Version und installiert sie auf Wunsch. Die Liste bleibt dabei erhalten.
+
+## Installation
+
+1. Auf dem Handy die [neueste Version](https://github.com/int3ks/overwatchlist-releases/releases/latest) öffnen und unter „Assets“ die Datei `overwatchlist-….apk` herunterladen.
+2. Die Datei öffnen. Android fragt beim ersten Mal, ob der Browser Apps installieren darf. Das einmal erlauben.
+3. Beim ersten Auto-Update fragt Android dasselbe noch einmal für OverWatchList.
+
+**Voraussetzung:** Android 9 oder neuer, 64-Bit-Gerät (praktisch alle Handys der letzten Jahre).
+
+## So liest du deine Prime-Watchlist ein
+
+1. Oben rechts auf **⋮** tippen und **„Prime-Watchlist einlesen“** wählen.
+2. Bei Amazon anmelden. Ein Passwortmanager wie Edge oder Google kann die Daten ausfüllen, wenn er in den Android-Einstellungen dafür ausgewählt ist.
+3. Sobald die Watchlist zu sehen ist, auf **„Einlesen“** tippen und warten, bis die App durchgescrollt hat.
+4. Auswählen und übernehmen.
+
+## Datenschutz
+
+- Die Liste und die Fotos liegen in der App auf deinem Handy. Sie können Teil der normalen Android-Sicherung sein, wenn diese eingeschaltet ist.
+- Die Texterkennung läuft direkt auf dem Handy, Fotos werden dafür nicht hochgeladen.
+- Das Amazon-Passwort gibst du auf der Amazon-Seite ein, die App speichert es nicht. Gespeichert bleibt nur die Anmeldung, wie in jedem Browser. Mit „Abmelden“ ist sie wieder weg, und sie wird nicht mitgesichert.
+- Für Updates fragt die App bei GitHub nach der neuesten Version.
+
+## Bekannte Grenzen
+
+- Der Watchlist-Import liest die normale Webseite von Amazon, eine offizielle Schnittstelle gibt es nicht. Ändert Amazon die Seite, kann er bis zu einem Update ausfallen.
+- Staffel- und Folgenzahlen stehen nicht in der Prime-Watchlist. Die Stunden sind dann nur grob geschätzt.
+- Bei kleinen Kanälen kennt die App manchmal nur ein Kürzel als Namen. Der Name lässt sich bei jedem Titel ändern.
+- Die Liste wird nicht zwischen mehreren Handys abgeglichen.
+
+---
+
+Privates Projekt ohne Verbindung zu Amazon, Apple, Disney, Netflix oder den anderen genannten Anbietern. Alle Marken gehören ihren jeweiligen Inhabern.
