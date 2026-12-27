@@ -15,6 +15,8 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 ### Rangliste der Dienste
 - Zeigt für jeden Dienst, wie viele Titel ihr dort noch sehen wollt. Der lohnendste steht oben.
 - Sortiert wahlweise nach Anzahl der Titel oder nach geschätzten Stunden.
+- Filter für Serien und Filme. Beim ersten Start sind nur Serien an, danach merkt sich die App eure Auswahl.
+- Unwichtige Titel lassen sich „ignorieren“ und zählen dann nicht mit.
 - Dienste, die ihr sowieso habt, stehen getrennt und zählen nicht mit. Voreingestellt ist Prime Video, bei jedem anderen Dienst lässt es sich einschalten.
 - Ein Tipp auf einen Dienst zeigt alle seine Titel. Was als „gesehen“ abgehakt ist, zählt nicht mehr mit.
 
@@ -25,9 +27,17 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 - Lässt Titel weg, die es nur zu kaufen oder gerade gar nicht gibt.
 - Vor dem Übernehmen wählt ihr aus, was auf die Liste soll: einzelne Titel, ganze Kanäle, nur Serien oder nur Filme.
 - Im selben Durchgang liest sie den Wiedergabeverlauf und schlägt vor, was als „gesehen“ abgehakt werden kann. Bei Serien zeigt sie, wie viele Folgen ihr schon gesehen habt.
-- Abgehakt wird erst, wenn ihr es bestätigt.
+- Danach holt sie die Folgenzahlen von TMDB. Serien, die ihr komplett gesehen habt, sind dann schon angehakt.
+- Übernommen wird erst, wenn ihr es bestätigt.
 
-### Infoseite fotografieren
+### Infoseite zu jedem Titel
+- Ein Tipp auf einen Titel zeigt Bild, Genre, Handlung, Staffeln und gesehene Folgen. Fehlendes holt die App beim ersten Öffnen selbst aus dem Internet.
+- Gibt es mehrere Titel mit dem Namen, fragt sie nach. Falsches lässt sich über „Bearbeiten“ ändern.
+
+### Neue Staffeln
+- Einmal am Tag sucht die App nach neuen Staffeln der Serien, die ihr als „gesehen“ abgehakt habt, und schickt eine Benachrichtigung. Die Serie zählt dann wieder in der Rangliste mit.
+
+### Infoseite vom Fernseher fotografieren
 - Ihr fotografiert die Infoseite einer Serie vom Fernseher oder nehmt einen Screenshot aus der Galerie.
 - Die Texterkennung füllt Name, Genre, Anbieter, Zusatzkanal, Staffeln und Folgen aus, soweit sie auf dem Bild stehen.
 - Alles lässt sich ändern oder komplett von Hand eintragen.
@@ -55,16 +65,21 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 - Die Liste und die Fotos liegen in der App auf deinem Handy. Sie können Teil der normalen Android-Sicherung sein, wenn diese eingeschaltet ist.
 - Die Texterkennung läuft direkt auf dem Handy, Fotos werden dafür nicht hochgeladen.
 - Das Amazon-Passwort gibst du auf der Amazon-Seite ein, die App speichert es nicht. Gespeichert bleibt nur die Anmeldung, wie in jedem Browser. Mit „Abmelden“ ist sie wieder weg, und sie wird nicht mitgesichert.
+- Titel, Bilder und Folgenzahlen kommen von themoviedb.org (TMDB). Dorthin gehen nur die Namen der gesuchten Titel.
 - Für Updates fragt die App bei GitHub nach der neuesten Version.
 
 ## Bekannte Grenzen
 
 - Der Abgleich liest die normalen Webseiten von Amazon, eine offizielle Schnittstelle gibt es nicht. Ändert Amazon die Seiten, kann er bis zu einem Update ausfallen.
-- Staffel- und Folgenzahlen stehen nicht in der Prime-Watchlist. Die Stunden sind dann nur grob geschätzt.
+- Die Stunden sind geschätzt, mit 45 Minuten pro Folge und 2 Stunden pro Film.
+- Prime zählt manche Folgen doppelt oder gar nicht. Die Vorschläge für „gesehen“ also kurz prüfen.
+- Neue Staffeln meldet die App, sobald sie laut TMDB erschienen sind. In Deutschland kann das später sein.
 - Jedes Prime-Profil hat einen eigenen Verlauf. Gelesen wird das gerade gewählte Profil.
 - Bei kleinen Kanälen kennt die App manchmal nur ein Kürzel als Namen. Der Name lässt sich bei jedem Titel ändern.
 - Die Liste wird nicht zwischen mehreren Handys abgeglichen.
 
 ---
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 Privates Projekt ohne Verbindung zu Amazon, Apple, Disney, Netflix oder den anderen genannten Anbietern. Alle Marken gehören ihren jeweiligen Inhabern.
