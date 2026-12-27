@@ -4,7 +4,7 @@
 
 **Welchen Streamingdienst buchen wir diesen Monat?** Diese Android-App beantwortet die Frage anhand eurer eigenen Watchlist.
 
-➡️ **[Neueste Version herunterladen](https://github.com/int3ks/overwatchlist-releases/releases/latest)**
+➡️ **[Neueste Version herunterladen](https://github.com/int3ks/overwatchlist-releases/releases/latest)** · [Installation](#installation) · [Anleitung](#anleitung)
 
 ## Wofür ist das gut?
 
@@ -24,8 +24,13 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 - Was es kostenlos in einer Mediathek gibt (ARD, ZDF, Arte, 3sat, KiKA, Funk), wird ebenfalls herausgerechnet.
 - Ein Tipp auf einen Dienst zeigt alle seine Titel. Was als „gesehen“ abgehakt ist, zählt nicht mehr mit.
 
+### Gerade gebucht
+- Unter „Gebucht“ hakt ihr an, welchen Kanal ihr gerade habt und bis wann. Er steht dann ganz oben, mit den Resttagen und allem, was noch offen ist.
+- Darunter seht ihr, welcher Kanal sich danach lohnt.
+- Läuft eine Staffel noch und endet erst nach der Buchung, warnt die App mit rotem Rahmen und ❗.
+
 ### Eure Rangfolge
-- „Alle“ zeigt die ganze Watchlist über alle Dienste, mit Suche nach Titel und Genre. Die Suche gibt es auch in der Liste jedes Dienstes.
+- „Alle“ zeigt die ganze Watchlist über alle Dienste, mit Suche nach Titel und Genre. Daneben lassen sich ein oder mehrere Genres anhaken. Beides gibt es auch in der Liste jedes Dienstes.
 - Der Stern nimmt einen Titel in eure Rangfolge auf. Zum Verschieben das Bild gedrückt halten und ziehen.
 - Ein grüner Rahmen zeigt, was ihr ohne Extrakosten sehen könnt.
 - Stern, „gesehen“ und „ignorieren“ lassen sich direkt in der Liste antippen. Der Titel bleibt dabei an seinem Platz. Neu sortiert wird beim nächsten Öffnen oder beim Herunterziehen der Liste.
@@ -71,19 +76,87 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 
 **Voraussetzung:** Android 9 oder neuer, 64-Bit-Gerät (praktisch alle Handys der letzten Jahre).
 
-## So gleichst du mit Prime ab
+## Anleitung
+
+### Die ersten Schritte
+
+1. **Watchlist holen:** Menü **⋮** → „Mit Prime abgleichen“. Wer Netflix hat, macht danach „Mit Netflix abgleichen“.
+2. **Sagen, was ihr immer habt:** Prime Video ist voreingestellt. Netflix schaltet ihr unter **⋮** → „Einstellungen“ ein. Bei jedem anderen Dienst gibt es den Schalter „Haben wir sowieso“, wenn ihr seine Kachel antippt.
+3. **Aufräumen:** Hakt ab, was ihr schon gesehen habt, und ignoriert, was nicht wichtig ist.
+4. **Nachsehen, was sich lohnt:** Der beste Kanal steht oben und ist farbig hervorgehoben.
+5. **Gebucht?** Dann oben unter „Gebucht“ anhaken.
+
+### Was bedeutet was?
+
+| Zeichen | Bedeutung |
+|---|---|
+| 🟩 **Grüner Rahmen** | Könnt ihr ohne Extrakosten sehen: im Dauerabo, in der Mediathek oder beim gerade gebuchten Kanal. |
+| 🟥 **Roter Rahmen mit ❗** | Die neue Staffel läuft noch und endet erst nach eurer Buchung. Ist der Kanal nicht gebucht, rechnet die App mit einem Monat ab heute. |
+| **Kein Rahmen** | Dafür müsstet ihr einen Kanal buchen. |
+| ★ **Voller Stern** | Steht in eurer Rangfolge. |
+| ☆ **Leerer Stern** | Antippen, dann kommt der Titel ans Ende der Rangfolge. |
+| ☑ **gesehen** | Fertig. Der Titel wird durchgestrichen und zählt nicht mehr mit. |
+| ☑ **ignorieren** | Nicht wichtig. Der Titel wird blass und zählt nicht mehr mit. |
+| **★ Platz 2: …** | Auf der Kachel eines Kanals: der Platz des Titels in eurer Rangfolge. |
+| **13 von 20 Folgen gesehen** | Aus eurem Verlauf bei Prime und Netflix oder von Hand abgehakt. |
+| **noch 31 Tage** | So lange ist der Kanal noch gebucht. |
+| **Balken auf der Kachel** | Wie viel der Kanal im Vergleich zum besten zu bieten hat. |
+
+### Die Startseite
+
+- **Nach Titeln** sortiert die Kanäle danach, wie viele Titel offen sind, **Nach Stunden** nach der geschätzten Zeit.
+- **Alle** zeigt eure ganze Liste: erst die Rangfolge, dann Offenes, Ignoriertes und Gesehenes.
+- **Serien** und **Filme** blenden die jeweilige Art ein und aus. Das gilt auch für die Zahlen auf den Kacheln.
+- Ein Tipp auf eine Kachel öffnet die Liste des Kanals, ein Tipp auf einen Titel seine Infoseite.
+
+### Einen Kanal als gebucht eintragen
+
+1. Oben auf **„Gebucht“** tippen und den Kanal anhaken. Die App rechnet mit einem Monat ab heute.
+2. Habt ihr schon früher gebucht, tippt auf das Kalender-Symbol daneben und wählt den letzten Tag.
+3. Nach dem letzten Tag zählt der Kanal von selbst wieder als buchbar. Verlängert ihr, setzt ihr einfach ein neues Datum.
+
+### Die Rangfolge
+
+1. Unter **„Alle“** oder in der Liste eines Kanals auf den Stern tippen.
+2. Unter „Alle“ das Bild gedrückt halten, bis das Handy vibriert, und den Titel an seinen Platz ziehen. Hat er kein Bild, geht es am Symbol mit den drei Strichen.
+
+### Suchen und filtern
+
+- Das Suchfeld findet Wörter im Titel und im Genre, auch kombiniert, zum Beispiel „krimi dexter“.
+- Unter **„Genre“** lassen sich mehrere anhaken. Ein Treffer reicht, die Titel mit den meisten Treffern stehen oben. Nur die Rangfolge behält ihre Reihenfolge.
+
+### Verklickt?
+
+Einfach noch einmal antippen. Der Titel bleibt so lange an seinem Platz. Neu sortiert wird erst, wenn ihr die Liste neu öffnet oder von oben herunterzieht.
+
+### Mit Prime abgleichen, Schritt für Schritt
 
 1. Oben rechts auf **⋮** tippen und **„Mit Prime abgleichen“** wählen.
 2. Bei Amazon anmelden. Ein Passwortmanager wie Edge oder Google kann die Daten ausfüllen, wenn er in den Android-Einstellungen dafür ausgewählt ist.
-3. Sobald die Watchlist zu sehen ist, auf **„Einlesen“** tippen und warten. Die App scrollt selbst durch die Watchlist und danach durch den Verlauf. „Stopp“ beendet nur den laufenden Schritt.
+3. Sobald der Verlauf zu sehen ist, auf **„Einlesen“** tippen und warten. Die App scrollt selbst durch den Verlauf und danach durch die Watchlist. „Stopp“ beendet nur den laufenden Schritt.
 4. Neue Titel auswählen und übernehmen, danach Gesehenes bestätigen.
 
-## So gleichst du mit Netflix ab
+### Mit Netflix abgleichen, Schritt für Schritt
 
 1. Oben rechts auf **⋮** tippen und **„Mit Netflix abgleichen“** wählen.
 2. Bei Netflix anmelden und, falls gefragt, das Profil wählen.
 3. Auf **„Einlesen“** tippen und warten. Scrollen ist nicht nötig.
 4. Neue Titel auswählen und übernehmen, danach Gesehenes bestätigen.
+
+### Was steht im Menü ⋮?
+
+| Menüpunkt | Wofür |
+|---|---|
+| **Mit Prime abgleichen** | Holt Watchlist und Verlauf von Prime. Am besten ab und zu wiederholen. |
+| **Mit Netflix abgleichen** | Holt „Meine Liste“ und den Verlauf von Netflix. |
+| **Folgenzahlen ergänzen** | Holt fehlende Folgenzahlen. Bei gleichnamigen Serien wählt ihr die richtige aus. Beim Abgleich passiert das von selbst. |
+| **Neue Staffeln suchen** | Sucht sofort nach neuen Staffeln, statt auf die tägliche Prüfung zu warten. |
+| **Einstellungen** | „Wir haben Netflix“ ein- oder ausschalten. |
+| **Nach Updates suchen** | Prüft sofort, ob es eine neue Version der App gibt. |
+
+### Einzelne Staffeln abhaken
+
+Auf der Infoseite einer Serie steht für jede Staffel ein eigenes Häkchen. Das hilft, wenn ihr etwas bei einem anderen Dienst oder auf DVD gesehen habt.
 
 ## Datenschutz
 
@@ -99,6 +172,7 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 - Die Stunden sind geschätzt, mit 45 Minuten pro Folge und 2 Stunden pro Film.
 - Prime zählt manche Folgen doppelt oder gar nicht. Die Vorschläge für „gesehen“ also kurz prüfen.
 - Neue Staffeln meldet die App, sobald sie laut TMDB erschienen sind. In Deutschland kann das später sein.
+- Die Termine laufender Staffeln kommen von TMDB und gelten für die Erstausstrahlung. In Deutschland kann es später sein. Steht das Staffelende noch nicht fest, zeigt die App „mindestens bis …“.
 - Wo ein Titel läuft, kommt von TMDB und ist nicht immer aktuell. Im Zweifel beim Dienst selbst nachsehen.
 - Jedes Profil bei Prime und Netflix hat einen eigenen Verlauf. Gelesen wird das gerade gewählte Profil.
 - Bei kleinen Kanälen kennt die App manchmal nur ein Kürzel als Namen. Der Name lässt sich bei jedem Titel ändern.
