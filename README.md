@@ -18,12 +18,14 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 - Dienste, die ihr sowieso habt, stehen getrennt und zählen nicht mit. Voreingestellt ist Prime Video, bei jedem anderen Dienst lässt es sich einschalten.
 - Ein Tipp auf einen Dienst zeigt alle seine Titel. Was als „gesehen“ abgehakt ist, zählt nicht mehr mit.
 
-### Prime-Watchlist einlesen
+### Mit Prime abgleichen
 - Anmeldung direkt auf der Amazon-Seite in der App, danach liest sie die ganze Watchlist ein.
 - Erkennt bei jedem Titel, zu welchem Zusatzkanal er gehört.
 - Fasst mehrere Staffeln einer Serie zusammen und überspringt, was schon in der App steht.
 - Lässt Titel weg, die es nur zu kaufen oder gerade gar nicht gibt.
 - Vor dem Übernehmen wählt ihr aus, was auf die Liste soll: einzelne Titel, ganze Kanäle, nur Serien oder nur Filme.
+- Im selben Durchgang liest sie den Wiedergabeverlauf und schlägt vor, was als „gesehen“ abgehakt werden kann. Bei Serien zeigt sie, wie viele Folgen ihr schon gesehen habt.
+- Abgehakt wird erst, wenn ihr es bestätigt.
 
 ### Infoseite fotografieren
 - Ihr fotografiert die Infoseite einer Serie vom Fernseher oder nehmt einen Screenshot aus der Galerie.
@@ -41,12 +43,12 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 
 **Voraussetzung:** Android 9 oder neuer, 64-Bit-Gerät (praktisch alle Handys der letzten Jahre).
 
-## So liest du deine Prime-Watchlist ein
+## So gleichst du mit Prime ab
 
-1. Oben rechts auf **⋮** tippen und **„Prime-Watchlist einlesen“** wählen.
+1. Oben rechts auf **⋮** tippen und **„Mit Prime abgleichen“** wählen.
 2. Bei Amazon anmelden. Ein Passwortmanager wie Edge oder Google kann die Daten ausfüllen, wenn er in den Android-Einstellungen dafür ausgewählt ist.
-3. Sobald die Watchlist zu sehen ist, auf **„Einlesen“** tippen und warten, bis die App durchgescrollt hat.
-4. Auswählen und übernehmen.
+3. Sobald die Watchlist zu sehen ist, auf **„Einlesen“** tippen und warten. Die App scrollt selbst durch die Watchlist und danach durch den Verlauf. „Stopp“ beendet nur den laufenden Schritt.
+4. Neue Titel auswählen und übernehmen, danach Gesehenes bestätigen.
 
 ## Datenschutz
 
@@ -57,8 +59,9 @@ Aber welcher lohnt sich gerade am meisten? Die Watchlist bei Prime ist schnell u
 
 ## Bekannte Grenzen
 
-- Der Watchlist-Import liest die normale Webseite von Amazon, eine offizielle Schnittstelle gibt es nicht. Ändert Amazon die Seite, kann er bis zu einem Update ausfallen.
+- Der Abgleich liest die normalen Webseiten von Amazon, eine offizielle Schnittstelle gibt es nicht. Ändert Amazon die Seiten, kann er bis zu einem Update ausfallen.
 - Staffel- und Folgenzahlen stehen nicht in der Prime-Watchlist. Die Stunden sind dann nur grob geschätzt.
+- Jedes Prime-Profil hat einen eigenen Verlauf. Gelesen wird das gerade gewählte Profil.
 - Bei kleinen Kanälen kennt die App manchmal nur ein Kürzel als Namen. Der Name lässt sich bei jedem Titel ändern.
 - Die Liste wird nicht zwischen mehreren Handys abgeglichen.
 
