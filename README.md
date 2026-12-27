@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="144" alt="App-Icon von OverWatchList"></p>
+
 # OverWatchList
 
 **Welchen Streamingdienst buchen wir diesen Monat?** Diese Android-App beantwortet die Frage anhand eurer eigenen Watchlist.
